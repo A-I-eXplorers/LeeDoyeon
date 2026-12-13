@@ -2,9 +2,12 @@
 
 ## 심소은
 Ridge -
+Lasso -
 
 ## 우유정
 Ridge -
+Lasso -
 
 ## 이충희
 Ridge -
+Lasso -
